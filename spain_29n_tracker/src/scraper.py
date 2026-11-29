@@ -1,10 +1,40 @@
 from datetime import datetime, timezone
 import json
+import os
 from pathlib import Path
+import subprocess
+import sys
 from typing import Any, Dict, List, Optional
 from playwright.sync_api import sync_playwright
 
 TARGET_URL = "https://resultados.29neleccionesgenerales.es/escrutinio/congreso"
+_PLAYWRIGHT_READY = False
+
+
+def ensure_playwright_browser(timeout_sec: int = 300) -> None:
+    global _PLAYWRIGHT_READY
+    if _PLAYWRIGHT_READY:
+        return
+
+    cache_root = Path(
+        os.environ.get(
+            "PLAYWRIGHT_BROWSERS_PATH",
+            Path.home() / ".cache" / "ms-playwright",
+        )
+    )
+    has_chromium = cache_root.exists() and any(
+        entry.is_dir() and "chromium" in entry.name.lower()
+        for entry in cache_root.iterdir()
+    )
+
+    if not has_chromium:
+        subprocess.run(
+            [sys.executable, "-m", "playwright", "install", "chromium"],
+            check=True,
+            timeout=timeout_sec,
+        )
+
+    _PLAYWRIGHT_READY = True
 
 
 def normalize_party_name(raw_name: str) -> str:
@@ -72,6 +102,7 @@ def _extract_from_json_payloads(payloads: List[Any]) -> Dict[str, Any]:
 
 
 def fetch_live_scrutiny(timeout_ms: int = 60000) -> Dict[str, Any]:
+    ensure_playwright_browser()
     captured_json: List[Any] = []
 
     with sync_playwright() as p:
