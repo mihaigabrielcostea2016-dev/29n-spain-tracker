@@ -1,0 +1,602 @@
+{
+  "election_year": 2023,
+  "source": "Official 2023 Congress CSVs per province",
+  "national_turnout_2023": 66.59,
+  "provinces": {
+    "A Coruña": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 667850,
+      "votes_2023": {
+        "PP": 292272,
+        "PSOE": 190897,
+        "SUMAR": 82618,
+        "BNG": 67653,
+        "VOX": 34410
+      },
+      "source_file": "congreso-2023-a-coruna.csv"
+    },
+    "Albacete": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 217205,
+      "votes_2023": {
+        "PP": 88299,
+        "PSOE": 76322,
+        "VOX": 36750,
+        "SUMAR": 15834
+      },
+      "source_file": "congreso-2023-albacete.csv"
+    },
+    "Alicante": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 879950,
+      "votes_2023": {
+        "PP": 330293,
+        "PSOE": 287737,
+        "VOX": 146133,
+        "SUMAR": 115787
+      },
+      "source_file": "congreso-2023-alicante-alacant.csv"
+    },
+    "Almería": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 314655,
+      "votes_2023": {
+        "PP": 131524,
+        "PSOE": 93282,
+        "VOX": 68364,
+        "SUMAR": 21485
+      },
+      "source_file": "congreso-2023-almeria.csv"
+    },
+    "Álava": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 166183,
+      "votes_2023": {
+        "PSOE": 46775,
+        "EH BILDU": 32987,
+        "PP": 30212,
+        "EAJ-PNV": 28075,
+        "SUMAR": 21561,
+        "VOX": 6573
+      },
+      "source_file": "congreso-2023-araba-alava.csv"
+    },
+    "Asturias": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 581066,
+      "votes_2023": {
+        "PP": 212816,
+        "PSOE": 205049,
+        "SUMAR": 88630,
+        "VOX": 74571
+      },
+      "source_file": "congreso-2023-asturias.csv"
+    },
+    "Ávila": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 89292,
+      "votes_2023": {
+        "PP": 42369,
+        "PSOE": 26828,
+        "VOX": 15068,
+        "SUMAR": 5027
+      },
+      "source_file": "congreso-2023-avila.csv"
+    },
+    "Badajoz": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 381811,
+      "votes_2023": {
+        "PSOE": 153473,
+        "PP": 148068,
+        "VOX": 53492,
+        "SUMAR": 26778
+      },
+      "source_file": "congreso-2023-badajoz.csv"
+    },
+    "Barcelona": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 2581756,
+      "votes_2023": {
+        "PSOE": 952347,
+        "SUMAR": 405993,
+        "PP": 434785,
+        "ERC": 328697,
+        "JUNTS": 258159,
+        "VOX": 201775
+      },
+      "source_file": "congreso-2023-barcelona.csv"
+    },
+    "Vizcaya": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 600697,
+      "votes_2023": {
+        "EAJ-PNV": 164188,
+        "PSOE": 157448,
+        "EH BILDU": 125867,
+        "PP": 70533,
+        "SUMAR": 66592,
+        "VOX": 16069
+      },
+      "source_file": "congreso-2023-bizkaia.csv"
+    },
+    "Burgos": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 195470,
+      "votes_2023": {
+        "PP": 82329,
+        "PSOE": 69775,
+        "VOX": 25858,
+        "SUMAR": 17508
+      },
+      "source_file": "congreso-2023-burgos.csv"
+    },
+    "Cáceres": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 229755,
+      "votes_2023": {
+        "PSOE": 91692,
+        "PP": 89633,
+        "VOX": 32076,
+        "SUMAR": 16354
+      },
+      "source_file": "congreso-2023-caceres.csv"
+    },
+    "Cádiz": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 611738,
+      "votes_2023": {
+        "PP": 221703,
+        "PSOE": 211200,
+        "VOX": 96720,
+        "SUMAR": 82115
+      },
+      "source_file": "congreso-2023-cadiz.csv"
+    },
+    "Cantabria": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 342878,
+      "votes_2023": {
+        "PP": 147326,
+        "PSOE": 116596,
+        "VOX": 49243,
+        "SUMAR": 29713
+      },
+      "source_file": "congreso-2023-cantabria.csv"
+    },
+    "Castellón": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 301932,
+      "votes_2023": {
+        "PP": 108302,
+        "PSOE": 100530,
+        "VOX": 48913,
+        "SUMAR": 44187
+      },
+      "source_file": "congreso-2023-castellon-castello.csv"
+    },
+    "Ceuta": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 32823,
+      "votes_2023": {
+        "PP": 12918,
+        "PSOE": 11332,
+        "VOX": 7752,
+        "SUMAR": 821
+      },
+      "source_file": "congreso-2023-ceuta.csv"
+    },
+    "Ciudad Real": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 278262,
+      "votes_2023": {
+        "PP": 114709,
+        "PSOE": 100102,
+        "VOX": 46046,
+        "SUMAR": 17405
+      },
+      "source_file": "congreso-2023-ciudad-real.csv"
+    },
+    "Córdoba": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 438176,
+      "votes_2023": {
+        "PP": 169976,
+        "PSOE": 144080,
+        "VOX": 62526,
+        "SUMAR": 61594
+      },
+      "source_file": "congreso-2023-cordoba.csv"
+    },
+    "Cuenca": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 111808,
+      "votes_2023": {
+        "PP": 45255,
+        "PSOE": 42528,
+        "VOX": 17700,
+        "SUMAR": 6325
+      },
+      "source_file": "congreso-2023-cuenca.csv"
+    },
+    "Guipúzcoa": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 370735,
+      "votes_2023": {
+        "EH BILDU": 117321,
+        "PSOE": 87709,
+        "EAJ-PNV": 85026,
+        "SUMAR": 40081,
+        "PP": 32721,
+        "VOX": 7877
+      },
+      "source_file": "congreso-2023-gipuzkoa.csv"
+    },
+    "Girona": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 311850,
+      "votes_2023": {
+        "PSOE": 93448,
+        "JUNTS": 63251,
+        "ERC": 47531,
+        "SUMAR": 35344,
+        "PP": 49570,
+        "VOX": 22706
+      },
+      "source_file": "congreso-2023-girona.csv"
+    },
+    "Granada": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 491505,
+      "votes_2023": {
+        "PP": 185996,
+        "PSOE": 165862,
+        "VOX": 81080,
+        "SUMAR": 58567
+      },
+      "source_file": "congreso-2023-granada.csv"
+    },
+    "Guadalajara": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 137707,
+      "votes_2023": {
+        "PP": 51195,
+        "PSOE": 46479,
+        "VOX": 27126,
+        "SUMAR": 12907
+      },
+      "source_file": "congreso-2023-guadalajara.csv"
+    },
+    "Huelva": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 250215,
+      "votes_2023": {
+        "PP": 93565,
+        "PSOE": 92326,
+        "VOX": 37572,
+        "SUMAR": 26752
+      },
+      "source_file": "congreso-2023-huelva.csv"
+    },
+    "Huesca": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 115019,
+      "votes_2023": {
+        "PP": 45783,
+        "PSOE": 40307,
+        "VOX": 15155,
+        "SUMAR": 13774
+      },
+      "source_file": "congreso-2023-huesca.csv"
+    },
+    "Islas Baleares": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 491123,
+      "votes_2023": {
+        "PP": 179303,
+        "PSOE": 151786,
+        "SUMAR": 83487,
+        "VOX": 76547
+      },
+      "source_file": "congreso-2023-illes-balears.csv"
+    },
+    "Jaén": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 355297,
+      "votes_2023": {
+        "PP": 137617,
+        "PSOE": 133819,
+        "VOX": 54400,
+        "SUMAR": 29461
+      },
+      "source_file": "congreso-2023-jaen.csv"
+    },
+    "La Rioja": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 170849,
+      "votes_2023": {
+        "PP": 79715,
+        "PSOE": 62322,
+        "VOX": 17056,
+        "SUMAR": 11470,
+        "ERC": 286
+      },
+      "source_file": "congreso-2023-la-rioja.csv"
+    },
+    "Las Palmas": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 477798,
+      "votes_2023": {
+        "PSOE": 175671,
+        "PP": 136857,
+        "VOX": 77343,
+        "SUMAR": 54369,
+        "CC": 33558
+      },
+      "source_file": "congreso-2023-las-palmas.csv"
+    },
+    "León": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 248211,
+      "votes_2023": {
+        "PP": 101605,
+        "PSOE": 92578,
+        "VOX": 35451,
+        "SUMAR": 18577
+      },
+      "source_file": "congreso-2023-leon.csv"
+    },
+    "Lleida": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 178242,
+      "votes_2023": {
+        "PSOE": 54414,
+        "ERC": 34331,
+        "JUNTS": 33228,
+        "PP": 29148,
+        "SUMAR": 14561,
+        "VOX": 12560
+      },
+      "source_file": "congreso-2023-lleida.csv"
+    },
+    "Lugo": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 196059,
+      "votes_2023": {
+        "PP": 99769,
+        "PSOE": 60163,
+        "BNG": 17197,
+        "SUMAR": 10287,
+        "VOX": 8643
+      },
+      "source_file": "congreso-2023-lugo.csv"
+    },
+    "Madrid": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 3531726,
+      "votes_2023": {
+        "PP": 1463183,
+        "PSOE": 1004599,
+        "SUMAR": 557780,
+        "VOX": 506164
+      },
+      "source_file": "congreso-2023-madrid.csv"
+    },
+    "Málaga": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 767582,
+      "votes_2023": {
+        "PP": 302000,
+        "PSOE": 239172,
+        "VOX": 129758,
+        "SUMAR": 96652
+      },
+      "source_file": "congreso-2023-malaga.csv"
+    },
+    "Melilla": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 25575,
+      "votes_2023": {
+        "PP": 13446,
+        "PSOE": 6943,
+        "VOX": 4359,
+        "SUMAR": 827
+      },
+      "source_file": "congreso-2023-melilla.csv"
+    },
+    "Murcia": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 731884,
+      "votes_2023": {
+        "PP": 307972,
+        "PSOE": 189210,
+        "VOX": 163124,
+        "SUMAR": 71578
+      },
+      "source_file": "congreso-2023-murcia.csv"
+    },
+    "Navarra": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 325242,
+      "votes_2023": {
+        "PSOE": 93553,
+        "EH BILDU": 58954,
+        "PP": 57134,
+        "UPN": 52188,
+        "SUMAR": 43922,
+        "VOX": 19491
+      },
+      "source_file": "congreso-2023-navarra.csv"
+    },
+    "Ourense": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 183785,
+      "votes_2023": {
+        "PP": 93182,
+        "PSOE": 56035,
+        "BNG": 15317,
+        "SUMAR": 10171,
+        "VOX": 9080
+      },
+      "source_file": "congreso-2023-ourense.csv"
+    },
+    "Palencia": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 92703,
+      "votes_2023": {
+        "PP": 40709,
+        "PSOE": 33613,
+        "VOX": 12504,
+        "SUMAR": 5877
+      },
+      "source_file": "congreso-2023-palencia.csv"
+    },
+    "Pontevedra": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 564377,
+      "votes_2023": {
+        "PP": 227658,
+        "PSOE": 179737,
+        "SUMAR": 75615,
+        "BNG": 53828,
+        "VOX": 27539
+      },
+      "source_file": "congreso-2023-pontevedra.csv"
+    },
+    "Salamanca": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 194251,
+      "votes_2023": {
+        "PP": 93318,
+        "PSOE": 60718,
+        "VOX": 29203,
+        "SUMAR": 11012
+      },
+      "source_file": "congreso-2023-salamanca.csv"
+    },
+    "Santa Cruz de Tenerife": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 476797,
+      "votes_2023": {
+        "PP": 174770,
+        "PSOE": 165590,
+        "CC": 82805,
+        "SUMAR": 53632
+      },
+      "source_file": "congreso-2023-santa-cruz-de-tenerife.csv"
+    },
+    "Segovia": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 86852,
+      "votes_2023": {
+        "PP": 39894,
+        "PSOE": 27113,
+        "VOX": 12510,
+        "SUMAR": 7137,
+        "ERC": 198
+      },
+      "source_file": "congreso-2023-segovia.csv"
+    },
+    "Sevilla": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 1031255,
+      "votes_2023": {
+        "PSOE": 387760,
+        "PP": 353663,
+        "SUMAR": 148745,
+        "VOX": 141087
+      },
+      "source_file": "congreso-2023-sevilla.csv"
+    },
+    "Soria": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 40550,
+      "votes_2023": {
+        "PP": 18895,
+        "PSOE": 14966,
+        "VOX": 4978,
+        "SUMAR": 1711
+      },
+      "source_file": "congreso-2023-soria.csv"
+    },
+    "Tarragona": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 356897,
+      "votes_2023": {
+        "PSOE": 121126,
+        "ERC": 55461,
+        "PP": 59761,
+        "SUMAR": 41719,
+        "JUNTS": 40791,
+        "VOX": 38039
+      },
+      "source_file": "congreso-2023-tarragona.csv"
+    },
+    "Teruel": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 62870,
+      "votes_2023": {
+        "PP": 26586,
+        "PSOE": 22226,
+        "VOX": 9932,
+        "SUMAR": 4126
+      },
+      "source_file": "congreso-2023-teruel.csv"
+    },
+    "Toledo": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 380525,
+      "votes_2023": {
+        "PP": 146533,
+        "PSOE": 126072,
+        "VOX": 76044,
+        "SUMAR": 31876
+      },
+      "source_file": "congreso-2023-toledo.csv"
+    },
+    "Valencia": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 1406318,
+      "votes_2023": {
+        "PP": 483469,
+        "PSOE": 461353,
+        "SUMAR": 242839,
+        "VOX": 218657
+      },
+      "source_file": "congreso-2023-valencia.csv"
+    },
+    "Valladolid": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 308763,
+      "votes_2023": {
+        "PP": 129170,
+        "PSOE": 103596,
+        "VOX": 47948,
+        "SUMAR": 28049
+      },
+      "source_file": "congreso-2023-valladolid.csv"
+    },
+    "Zamora": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 99288,
+      "votes_2023": {
+        "PP": 46196,
+        "PSOE": 33601,
+        "VOX": 13652,
+        "SUMAR": 5839
+      },
+      "source_file": "congreso-2023-zamora.csv"
+    },
+    "Zaragoza": {
+      "turnout_2023": 66.59,
+      "valid_votes_2023": 495935,
+      "votes_2023": {
+        "PP": 186776,
+        "PSOE": 159858,
+        "VOX": 79376,
+        "SUMAR": 69925
+      },
+      "source_file": "congreso-2023-zaragoza.csv"
+    }
+  }
+}

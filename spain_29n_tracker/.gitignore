@@ -1,0 +1,12 @@
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.log
+
+**/data/raw_2023_csv/
+**/data/snapshots/*.json
+**/data/snapshots/*.csv
+**/output/*.html
+**/output/*.json

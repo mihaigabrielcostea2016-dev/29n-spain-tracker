@@ -1,0 +1,24 @@
+{
+  "tracked_2026_parties": [
+    "PP",
+    "PSOE",
+    "VOX",
+    "FRENTE AMPLIO",
+    "FRENTE AMPLIO-COMPROMÍS",
+    "FRENTE AMPLI",
+    "PODEMOS",
+    "ERC",
+    "JUNTS",
+    "EH BILDU",
+    "EAJ-PNV",
+    "BNG",
+    "CC",
+    "UPN"
+  ],
+  "sumar_split_priors": {
+    "PODEMOS": 0.01,
+    "FRENTE AMPLIO-COMPROMÍS": 0.04,
+    "FRENTE AMPLI": 0.03,
+    "FRENTE AMPLIO": 0.92
+  }
+}
